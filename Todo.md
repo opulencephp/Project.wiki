@@ -1,0 +1,1 @@
+* Write an installation script instead of relying on `composer create-project`, which doesn't include files like .gitignore
